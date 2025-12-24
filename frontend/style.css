@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef3f8;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 400px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+.center {
+  margin-top: 100px;
+}
+
+input {
+  width: 90%;
+  margin: 6px;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 6px;
+  cursor: pointer;
+  border: none;
+  background: #4285f4;
+  color: white;
+  border-radius: 6px;
+}
+
+.topbar {
+  background: #4285f4;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}

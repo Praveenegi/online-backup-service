@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - Backup Service</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth(); loadFiles();">
+
+<div class="topbar">
+  <h2>Backup & Restore Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="card">
+  <h3>Upload File</h3>
+  <input type="file" id="fileInput">
+  <button onclick="uploadFile()">Backup</button>
+</div>
+
+<div class="card">
+  <h3>Your Saved Backups</h3>
+  <ul id="fileList"></ul>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
